@@ -534,6 +534,29 @@
     --ring: 39 100% 71%;
   }
 
+  .nordic {
+    --background: 212 42% 9%;
+    --background-foreground: 212 38% 12%;
+    --foreground: 205 38% 92%;
+    --muted: 212 28% 16%;
+    --muted-foreground: 205 18% 66%;
+    --popover: 212 42% 8%;
+    --popover-foreground: 205 38% 96%;
+    --card: 212 40% 11%;
+    --card-foreground: 205 38% 90%;
+    --border: 210 26% 19%;
+    --input: 210 26% 22%;
+    --primary: 210 34% 63%;
+    --primary-foreground: 200 60% 8%;
+    --secondary: 205 30% 22%;
+    --secondary-foreground: 200 30% 88%;
+    --accent: 210 30% 18%;
+    --accent-foreground: 205 38% 92%;
+    --destructive: 354 62% 55%;
+    --destructive-foreground: 0 0% 100%;
+    --ring: 210 34% 63%;
+  }
+
   .arduino-light {
     --background: 0 0% 100%;
     --background-foreground: 0 0% 98%;

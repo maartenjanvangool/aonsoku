@@ -1,10 +1,10 @@
 {
-  "name": "Aonsoku",
-  "short_name": "Aonsoku",
+  "name": "Aonsoku Nordic",
+  "short_name": "Aonsoku Nordic",
   "description": "A modern desktop client for Navidrome/Subsonic servers.",
-  "theme_color": "#060E23",
+  "theme_color": "#2E3440",
   "categories": ["music", "entertainment"],
-  "background_color": "#20b358",
+  "background_color": "#81a1c1",
   "start_url": "/",
   "display": "standalone",
   "icons": [

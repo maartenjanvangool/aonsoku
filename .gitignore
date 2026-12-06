@@ -34,3 +34,17 @@ env-config.js
 out
 
 .pnpm-store/*
+# >>> bootstrap-agent: local agent kits >>>
+.agent/kit-local/
+.agent/pi-workload/
+.pi/agent/local-models.json
+.pi/settings.json
+.agent/bootstrap.local
+.agent/mounts.local
+/sync-to-sandbox.sh
+/pi
+# <<< bootstrap-agent: local agent kits <<<
+
+# local agent harness state and local theme screenshots
+/.agent/
+/screenshots/

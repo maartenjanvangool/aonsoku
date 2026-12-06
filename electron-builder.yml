@@ -1,5 +1,5 @@
-appId: com.victoralvesf.aonsoku
-productName: Aonsoku
+appId: com.maartenjanvangool.aonsoku
+productName: Aonsoku Nordic
 copyright: Copyright © 2026 Victor Alves
 icon: ./build/icon.ico
 artifactName: '${productName}-v${version}-${os}-${arch}.${ext}'
@@ -18,7 +18,7 @@ extraResources:
     to: resources
 
 win:
-  executableName: Aonsoku
+  executableName: AonsokuNordic
   target:
     - target: nsis
       arch:
@@ -39,7 +39,7 @@ mac:
   entitlementsInherit: build/entitlements.mac.plist
   notarize: false
   identity: "-"
-  icon: ./build/icon.icns
+  icon: ./build/icon.png
   target:
     - target: dmg
       arch:
@@ -47,6 +47,7 @@ mac:
         - arm64
 
 linux:
+  executableName: aonsoku-nordic
   target:
     - target: AppImage
       arch:
@@ -57,14 +58,17 @@ linux:
         - x64
         - arm64
     - deb
-  maintainer: victoralvesf
+  maintainer: maartenjanvangool
   category: AudioVideo
   synopsis: 'A modern desktop music client for Navidrome and OpenSubsonic servers.'
+
+deb:
+  packageName: aonsoku-nordic
 
 npmRebuild: true
 nativeRebuilder: legacy
 
 publish:
   provider: github
-  owner: victoralvesf
+  owner: maartenjanvangool
   repo: aonsoku

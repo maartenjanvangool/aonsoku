@@ -23,6 +23,7 @@ export enum Theme {
   Vesper = 'vesper',
   Mirage = 'mirage',
   ArduinoLight = 'arduino-light',
+  Nordic = 'nordic',
 }
 
 export interface IThemeContext {
